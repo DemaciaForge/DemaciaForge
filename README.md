@@ -5,7 +5,6 @@ from local-first AI assistants to authorized security research workflows.
 
 ## 🔭 Featured projects
 
-- **[Neko](https://github.com/DemaciaForge/NekoSportsWorldTool)** — AI assistant supporting local & cloud models (GPT / Claude / Gemini / DeepSeek), built with Tauri + Rust. Streaming output, tool calling, roles & workflow management.
 - **[Ximalaya-Decrypt-Enhance](https://github.com/DemaciaForge/Ximalaya-Decrypt-Enhance)** — .xm audio decryption tool with crash-resistance enhancements. ★29
 - **[CommDoctor](https://github.com/DemaciaForge/CommDoctor)** — AI-powered diagnostic system for telecom base stations: device registry, auto-inspection, anomaly detection, and repair-ticket generation via DeepSeek API.
 
