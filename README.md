@@ -7,6 +7,7 @@ from local-first AI assistants to authorized security research workflows.
 
 - **[Ximalaya-Decrypt-Enhance](https://github.com/DemaciaForge/Ximalaya-Decrypt-Enhance)** — .xm audio decryption tool with crash-resistance enhancements. ★29
 - **[CommDoctor](https://github.com/DemaciaForge/CommDoctor)** — AI-powered diagnostic system for telecom base stations: device registry, auto-inspection, anomaly detection, and repair-ticket generation via DeepSeek API.
+-  **[quant-research-methodology](https://github.com/DemaciaForge/quant-research-methodology)** — 量化研究证伪框架：预注册、历史否决、蒙特卡洛零模型、功效模拟。
 
 ## 🧪 What I'm exploring
 
